@@ -6,110 +6,40 @@
 <title>Carsentials</title>
 <link rel="icon" type="image/png" href="logo.png">
 <link rel="stylesheet" href="homepage.css">
+<script src="homepage.js" defer></script>
 </head>
 <body>
-
 <div class="santa-claus" onclick="clickSanta()"><img src="santaclaus.png" alt="santaclaus"></div>
-
-<div class="santa-popup" id="santaPopup">
-  <div style="font-size:50px">🎅🎉</div>
-  <h2 id="popupTitle">YEHEY, BES!</h2>
-  <p id="santaPopupText">"Santa Discount unlocked! Get 20% OFF now!"</p>
-  <p style="font-weight:900;color:#e60000" id="popupCode">Code: SANTA20 • Valid Dec 1-31</p>
-  <button onclick="closeSantaPopup()">OK, BES! SHOP NA!</button>
-</div>
-
+<div class="santa-popup" id="santaPopup"><div style="font-size:50px">🎅🎉</div><h2 id="popupTitle">YEHEY, BES!</h2><p id="santaPopupText">Santa Discount unlocked! Get 20% OFF now!</p><p style="font-weight:900;color:#e60000" id="popupCode">Code: SANTA20 • Valid Dec 1-31</p><button onclick="closeSantaPopup()">OK, BES! SHOP NA!</button></div>
 <div class="toast" id="toast">🎅 Discount Applied!</div>
-
-<div class="auth-overlay" id="authOverlay">
-  <div class="auth-box">
-    <div class="auth-checker"></div>
-    <div class="auth-body">
-      <div style="font-size:40px">🏁</div>
-      <h2 id="authTitle">LOGIN, BES!</h2>
-      <p style="font-size:13px;color:#666;margin:6px 0 12px" id="authSub">Welcome back!!!</p>
-      <div class="auth-tabs">
-        <button id="tabLogin" class="active" onclick="switchAuth('login')">LOGIN</button>
-        <button id="tabRegister" onclick="switchAuth('register')">REGISTER</button>
-      </div>
-      <div id="loginForm">
-        <input type="email" id="loginEmail" placeholder="Email mo, bes...">
-        <input type="password" id="loginPass" placeholder="Password mo, bes...">
-        <button onclick="doLogin()">🔐 LOGIN</button>
-        <div style="font-size:12px;color:#666;margin-top:8px">Demo: Register ka muna, bes!</div>
-      </div>
-      <div id="registerForm" style="display:none">
-        <input type="text" id="regName" placeholder="Full Name mo, bes...">
-        <input type="email" id="regEmail" placeholder="Email mo, bes...">
-        <input type="password" id="regPass" placeholder="Password mo, bes... min 4 chars">
-        <input type="password" id="regPass2" placeholder="Confirm Password, bes...">
-        <label style="display:flex;gap:6px;font-size:12px;text-align:left;margin-bottom:8px"><input type="checkbox" id="regAgree" style="width:auto"> Agree ako, bes!</label>
-        <button onclick="doRegister()" style="background:#e60000">🎁 REGISTER • GET FIRST15</button>
-      </div>
-      <div id="authMsg" style="font-size:13px;font-weight:900;margin-top:10px"></div>
-      <div style="font-size:13px;margin-top:10px">Wala ka pang account? <b onclick="switchAuth('register')" style="color:#e60000;cursor:pointer">Register, bes!</b> • May account ka na? <b onclick="switchAuth('login')" style="color:#e60000;cursor:pointer">Login, bes!</b></div>
-      <button onclick="closeAuth()" style="background:#fff;color:#000;border:2px solid #000;margin-top:12px">CLOSE</button>
-    </div>
-    <div class="auth-checker"></div>
-  </div>
-</div>
-
+<div class="auth-overlay" id="authOverlay"><div class="auth-box"><div class="auth-checker"></div><div class="auth-body"><div style="font-size:40px">🏁</div><h2 id="authTitle">LOGIN, BES!</h2><p style="font-size:13px;color:#666;margin:6px 0 12px" id="authSub">Welcome back!!!</p><div class="auth-tabs"><button id="tabLogin" class="active" onclick="switchAuth('login')">LOGIN</button><button id="tabRegister" onclick="switchAuth('register')">REGISTER</button></div><div id="loginForm"><input type="email" id="loginEmail" placeholder="Email mo, bes..."><input type="password" id="loginPass" placeholder="Password mo, bes..."><button onclick="doLogin()">🔐 LOGIN</button><div style="font-size:12px;color:#666;margin-top:8px">Demo: bes@gmail.com / 1234</div></div><div id="registerForm" style="display:none"><input type="text" id="regName" placeholder="Full Name mo, bes..."><input type="email" id="regEmail" placeholder="Email mo, bes..."><input type="password" id="regPass" placeholder="Password mo, bes... min 4 chars"><input type="password" id="regPass2" placeholder="Confirm Password, bes..."><label style="display:flex;gap:6px;font-size:12px;text-align:left;margin-bottom:8px"><input type="checkbox" id="regAgree" style="width:auto"> Agree ako, bes!</label><button onclick="doRegister()" style="background:#e60000">🎁 REGISTER • GET FIRST15</button></div><div id="authMsg" style="font-size:13px;font-weight:900;margin-top:10px"></div><div style="font-size:13px;margin-top:10px">Wala ka pang account? <b onclick="switchAuth('register')" style="color:#e60000;cursor:pointer">Register, bes!</b> • May account ka na? <b onclick="switchAuth('login')" style="color:#e60000;cursor:pointer">Login, bes!</b></div><button onclick="closeAuth()" style="background:#fff;color:#000;border:2px solid #000;margin-top:12px">CLOSE</button></div><div class="auth-checker"></div></div></div>
 <div class="checker"></div>
-
 <header>
-  <div class="logo-wrap" onclick="goHome()">
-    <img src="logo.png" onerror="this.src='https://via.placeholder.com/120?text=LOGO'" alt="Carsentials Logo">
-    <h1>🏁 <b>CARS</b>ENTIALS <span>RACING</span></h1>
-  </div>
-  <div class="top-btns">
-    <div id="authButtons" style="display:flex;gap:8px"><button class="login-btn" onclick="openAuth('login')">🔐 LOGIN</button><button class="register-btn" onclick="openAuth('register')">🎁 REGISTER</button></div>
-    <div class="user-box" id="userBox"><span>👤 Hi, <span id="userName">Bes</span>!</span><button onclick="logout()">LOGOUT</button></div>
-    <button class="support-btn" onclick="toggleSupport()">💬 SUPPORT</button>
-    <button class="history-btn" onclick="toggleHistory()">📦 ORDERS</button>
-    <button class="cart-btn" onclick="toggleCart()">🏁 CART (<span id="cartCount">0</span>)</button>
-  </div>
-</header>
-
-<div class="checker"></div>
-
-<div class="home-checker"><div class="home-checker-box">🏁 EVERYTHING YOUR CAR NEEDS, <span>BES!</span> 🏁</div></div>
-
-<div class="hero">
-  <h2>Checkered Flag • Race-Ready Parts</h2>
-  <p id="heroWelcome">Checkered Flag Theme • Automotive Parts • Race-ready</p>
-  <div class="promo">🏁 CARSENTIALS • RACING PARTS</div>
+<div class="logo-wrap" onclick="goHome()"><img src="logo.png" onerror="this.src='https://via.placeholder.com/120?text=LOGO'" alt="Carsentials Logo"><h1>🏁 <b>CARS</b>ENTIALS <span>RACING</span></h1></div>
+<div class="top-btns">
+<div id="authButtons" style="display:flex;gap:8px"><button class="login-btn" onclick="openAuth('login')">🔐 LOGIN</button><button class="register-btn" onclick="openAuth('register')">🎁 REGISTER</button></div>
+<div class="user-box" id="userBox"><span>👤 Hi, <span id="userName">Bes</span>!</span><button onclick="logout()">LOGOUT</button></div>
+<button class="support-btn" onclick="toggleSupport()">💬 SUPPORT</button>
+<button class="history-btn" onclick="toggleHistory()">📦 ORDERS</button>
+<button class="cart-btn" onclick="toggleCart()">🏁 CART (<span id="cartCount">0</span>)</button>
 </div>
-
+</header>
 <div class="checker"></div>
-
-<div class="back-bar" id="backBar"><button class="back-btn" onclick="goHome()">⬅ BACK TO HOMEPAGE</button><div class="breadcrumb">Home > <span id="currentCat">All</span></div><button onclick="goHome()" style="margin-left:auto;background:#fff;border:2px solid #000;padding:8px 12px;font-weight:900;cursor:pointer">🏠 HOME</button></div>
-
+<div class="home-checker"><div class="home-checker-box">🏁 EVERYTHING YOUR CAR NEEDS, <span>BES!</span> 🏁</div></div>
+<div class="hero"><h2>Checkered Flag • Race-Ready Parts</h2><p id="heroWelcome">Checkered Flag Theme • Automotive Parts • Race-ready</p><div class="promo">🏁 CARSENTIALS • RACING PARTS</div></div>
+<div class="checker"></div>
+<div class="back-bar" id="backBar"><button class="back-btn" onclick="goHome()">⬅ BACK TO HOMEPAGE</button><div class="breadcrumb">Home &gt; <span id="currentCat">All</span></div><button onclick="goHome()" style="margin-left:auto;background:#fff;border:2px solid #000;padding:8px 12px;font-weight:900;cursor:pointer">🏠 HOME</button></div>
 <div class="cat-bar"><button class="cat-btn active" data-cat="All" onclick="selectCategory('All')">🏁 ALL</button><button class="cat-btn" data-cat="Engine" onclick="selectCategory('Engine')">🔧 Engine</button><button class="cat-btn" data-cat="Electrical" onclick="selectCategory('Electrical')">⚡ Electrical</button><button class="cat-btn" data-cat="Brakes" onclick="selectCategory('Brakes')">🛑 Brakes</button><button class="cat-btn" data-cat="Tires" onclick="selectCategory('Tires')">🛞 Tires</button><button class="cat-btn" data-cat="Accessories" onclick="selectCategory('Accessories')">✨ Accessories</button></div>
-
 <div class="controls"><input type="text" id="search" placeholder="Search: alternator, radiator..." oninput="render()"><select id="category" onchange="selectCategory(this.value)"><option value="All">All Categories</option><option value="Engine">Engine</option><option value="Electrical">Electrical</option><option value="Brakes">Brakes</option><option value="Tires">Tires</option><option value="Accessories">Accessories</option></select></div>
-
 <div class="grid" id="productGrid"></div>
-
 <div style="text-align:center;padding:0 20px 20px"><button onclick="goHome()" style="background:#000;color:#fff;border:2px solid #000;padding:12px 20px;font-weight:900;cursor:pointer">⬅ BACK TO HOMEPAGE</button></div>
-
 <div class="home-checker"><div class="home-checker-box">🏁 CHECKERED FLAG • <span>CARSENTIALS</span> • CEBU 🏁</div></div>
-
 <div class="cart-box" id="cartBox"><h3>🏁 Your Cart</h3><div id="cartUserLine" style="font-size:12px;font-weight:900;margin-bottom:8px"></div><div id="cartItems"></div><div id="subtotalLine" style="font-size:13px;margin-top:8px"></div><div id="discountLine" class="discount-line"></div><div id="minMsg" style="font-size:12px;color:#e60000;font-weight:900;margin-top:4px"></div><h3 id="total">Total: ₱0</h3><div style="background:#ffcc00;border:2px dashed #e60000;padding:10px;margin-top:10px;font-weight:900;font-size:13px;text-align:center">🎅 SECRET DISCOUNTS, BES! 👇</div><div class="discount-cards"><button class="santa" id="btnSanta" onclick="applyDiscountType('SANTA20')">🎅 SANTA20<br>20% OFF • Dec 1-31</button><button class="first" id="btnFirst" onclick="applyDiscountType('FIRST15')">🎁 FIRST15<br>15% OFF Min 15k</button></div><div class="promo-box"><input type="text" id="promoCode" placeholder="SANTA20 / FIRST15"><button onclick="applyPromo()">APPLY</button></div><div id="promoMsg" style="font-size:12px;margin-top:6px;font-weight:900"></div><label style="display:flex;gap:6px;font-size:12px;margin-top:8px;align-items:center"><input type="checkbox" id="firstTimeCheck"> First time ko, bes! (For FIRST15)</label><button class="checkout" onclick="checkout()">🏁 CHECKOUT</button><button onclick="goHome();toggleCart()" style="width:100%;margin-top:8px;padding:10px;background:#fff;border:2px solid #000;font-weight:900;cursor:pointer">⬅ BACK TO HOMEPAGE</button></div>
-
 <div class="history-box" id="historyBox"><h3>📦 Your Orders, Bes!</h3><div id="historyItems" style="margin-top:10px"></div><button onclick="toggleHistory()" style="width:100%;margin-top:10px;padding:10px;background:#000;color:#fff;border:none;font-weight:900;cursor:pointer">CLOSE</button></div>
-
 <div class="support-box" id="supportBox"><div class="support-head"><div><h3>💬 Carsentials Support</h3><span style="font-size:12px;color:#ffcc00">● Online • Sasagot Kami, Bes!</span></div><button onclick="toggleSupport()" style="background:#fff;border:none;padding:4px 8px;font-weight:900;cursor:pointer">X</button></div><div class="support-checker"></div><div class="support-body"><div class="chat-box" id="chatBox"><div class="chat-msg agent">Hi, Bes! Login ka na, bes!</div><div class="chat-msg">Bes: Paano mag-login, bes?</div><div class="chat-msg agent">Click LOGIN sa taas, bes!</div></div><div class="support-input"><input type="text" id="chatInput" placeholder="Type mo dito, bes..." onkeydown="if(event.key==='Enter') sendChat()"><button onclick="sendChat()">SEND</button></div><h4 style="margin:14px 0 8px">Quick Help, Bes!</h4><div class="support-card" onclick="quickHelp('login')"><b>🔐 Login / Register?</b><p>Click LOGIN / REGISTER sa taas, bes!</p></div><div class="support-card" onclick="quickHelp('order')"><b>📦 Paano Mag-Order?</b><p>Click Add to Cart → Cart → Checkout → Resibo!</p></div></div></div>
-
 <button class="float-support" onclick="toggleSupport()">💬 SUPPORT</button>
-
 <div class="receipt-overlay" id="receiptOverlay"><div class="receipt"><div class="receipt-checker"></div><div class="receipt-body"><div style="font-size:40px">🏁</div><h2><b>CARS</b>ENTIALS</h2><p style="font-size:12px;font-weight:bold">RACING AUTO PARTS • CEBU CITY</p><p style="font-size:12px;color:#e60000;font-weight:900">DISCOUNT: <span id="rDiscountLabel">-</span></p><div class="receipt-info"><div><b>Order No:</b> <span id="rOrder"></span></div><div><b>Date:</b> <span id="rDate"></span></div><div><b>Customer:</b> <span id="rCustomer">Bes / Walk-in</span></div><div><b>Payment:</b> Cash / GCash</div></div><div id="rItems"></div><div style="display:flex;justify-content:space-between;font-size:13px;margin-top:8px"><span>Subtotal:</span><span id="rSub"></span></div><div style="display:flex;justify-content:space-between;font-size:13px;color:#e60000;font-weight:900"><span>Discount:</span><span id="rDisc"></span></div><div class="receipt-total"><span>TOTAL:</span><span id="rTotal"></span></div><p style="font-size:12px;margin-top:12px;border-top:2px dashed #000;padding-top:10px">*** THANK YOU, BES! ***<br>Balik ka ulit, bes! 🏁</p><div class="receipt-btns"><button class="btn-print" onclick="window.print()">🖨️ PRINT</button><button class="btn-close" onclick="closeReceipt()">CLOSE</button></div><button onclick="closeReceipt();goHome()" style="width:100%;margin-top:8px;padding:10px;background:#fff;border:2px solid #000;font-weight:900;cursor:pointer">⬅ BACK TO HOMEPAGE</button></div><div class="receipt-checker"></div></div></div>
-
 <footer>🏁 CARSENTIALS • Checkered Flag Theme, Bes! • Cebu City, Bes!</footer>
 <div class="checker"></div>
-
-<script>
-/* DITO MO I-PASTE YUNG BUONG JS NA BINIGAY KO SAYO KANINA */
-</script>
-
 </body>
 </html>
