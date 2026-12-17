@@ -9,10 +9,38 @@
 <script src="homepage.js" defer></script>
 </head>
 <body>
+<div id="loginPage" class="login-page">
+<div class="login-checker"></div>
+<div class="login-card">
+<img src="logo.png" onerror="this.src='https://via.placeholder.com/120?text=LOGO'" alt="Carsentials Logo" class="login-logo">
+<h1>🏁 <b>CARS</b>ENTIALS <span>RACING</span></h1>
+<p class="login-tagline">Everything Your Car Needs!</p>
+<h2 id="lpTitle">LOGIN</h2>
+<p id="lpSub" class="login-sub">Welcome back! Please log in to continue.</p>
+<div class="auth-tabs"><button id="lpTabLogin" class="active" onclick="switchLoginPage('login')">LOGIN</button><button id="lpTabRegister" onclick="switchLoginPage('register')">REGISTER</button></div>
+<div id="lpLoginForm">
+<input type="email" id="lpLoginEmail" placeholder="Your email...">
+<input type="password" id="lpLoginPass" placeholder="Your password...">
+<button class="login-main-btn" onclick="doLoginPage()">🔐 LOGIN</button>
+<div class="login-demo">Demo: bes@gmail.com / 1234</div>
+</div>
+<div id="lpRegisterForm" style="display:none">
+<input type="text" id="lpRegName" placeholder="Your full name...">
+<input type="email" id="lpRegEmail" placeholder="Your email...">
+<input type="password" id="lpRegPass" placeholder="Your password... min 4 chars">
+<input type="password" id="lpRegPass2" placeholder="Confirm password...">
+<label class="login-agree"><input type="checkbox" id="lpRegAgree"> I agree!</label>
+<button class="login-main-btn register" onclick="doRegisterPage()">🎁 REGISTER • GET FIRST15</button>
+</div>
+<div id="lpMsg" class="login-msg"></div>
+<button class="guest-btn" onclick="enterAsGuest()">CONTINUE AS GUEST</button>
+</div>
+<div class="login-checker"></div>
+</div>
 <div class="santa-claus" onclick="clickSanta()"><img src="santaclaus.png" alt="santaclaus"></div>
 <div class="santa-popup" id="santaPopup"><div style="font-size:50px">🎅🎉</div><h2 id="popupTitle">YAY!</h2><p id="santaPopupText">Santa Discount unlocked! Get 20% OFF now!</p><p style="font-weight:900;color:#e60000" id="popupCode">Code: SANTA20 • Valid Dec 1-31</p><button onclick="closeSantaPopup()">OK, LET'S SHOP!</button></div>
 <div class="toast" id="toast">🎅 Discount Applied!</div>
-<div class="auth-overlay" id="authOverlay"><div class="auth-box"><div class="auth-checker"></div><div class="auth-body"><div style="font-size:40px">🏁</div><h2 id="authTitle">LOGIN!</h2><p style="font-size:13px;color:#666;margin:6px 0 12px" id="authSub">Welcome back!!!</p><div class="auth-tabs"><button id="tabLogin" class="active" onclick="switchAuth('login')">LOGIN</button><button id="tabRegister" onclick="switchAuth('register')">REGISTER</button></div><div id="loginForm"><input type="email" id="loginEmail" placeholder="Your email..."><input type="password" id="loginPass" placeholder="Your password..."><button onclick="doLogin()">🔐 LOGIN</button><div style="font-size:12px;color:#666;margin-top:8px">Demo: bes@gmail.com / 1234</div></div><div id="registerForm" style="display:none"><input type="text" id="regName" placeholder="Your full name..."><input type="email" id="regEmail" placeholder="Your email..."><input type="password" id="regPass" placeholder="Your password... min 4 chars"><input type="password" id="regPass2" placeholder="Confirm password..."><label style="display:flex;gap:6px;font-size:12px;text-align:left;margin-bottom:8px"><input type="checkbox" id="regAgree" style="width:auto"> I agree!</label><button onclick="doRegister()" style="background:#e60000">🎁 REGISTER • GET FIRST15</button></div><div id="authMsg" style="font-size:13px;font-weight:900;margin-top:10px"></div><div style="font-size:13px;margin-top:10px">No account yet? <b onclick="switchAuth('register')" style="color:#e60000;cursor:pointer">Register!</b> • Already have an account? <b onclick="switchAuth('login')" style="color:#e60000;cursor:pointer">Login!</b></div><button onclick="closeAuth()" style="background:#fff;color:#000;border:2px solid #000;margin-top:12px">CLOSE</button></div><div class="auth-checker"></div></div></div>
+<div class="auth-overlay" id="authOverlay"><div class="auth-box"><div class="auth-checker"></div><div class="auth-body"><div style="font-size:40px">🏁</div><h2 id="authTitle">LOGIN!</h2><p style="font-size:13px;color:#666;margin:6px 0 12px" id="authSub">Welcome back!!!</p><div class="auth-tabs"><button id="tabLogin" class="active" onclick="switchAuth('login')">LOGIN</button><button id="tabRegister" onclick="switchAuth('register')">REGISTER</button></div><div id="loginForm"><input type="email" id="loginEmail" placeholder="Your email..."><input type="password" id="loginPass" placeholder="Your password..."><button onclick="doLogin()">🔐 LOGIN</button><div style="font-size:12px;color:#666;margin-top:8px">Demo: bes@gmail.com / 1234</div></div><div id="registerForm" style="display:none"><input type="text" id="regName" placeholder="Your full name..."><input type="email" id="regEmail" placeholder="Your email..."><input type="password" id="regPass" placeholder="Your password... min 4 chars"><input type="password" id="regPass2" placeholder="Confirm password..."><label style="display:flex;gap:6px;font-size:12px;text-align:left;margin-bottom:8px"><input type="checkbox" id="regAgree" style="width:auto"> I agree!</label><button onclick="doRegister()" style="background:#e60000">🎁 REGISTER • GET FIRST15</button></div><div id="authMsg" style="font-size:13px;font-weight:900;margin-top:10px"></div><button onclick="closeAuth()" style="background:#fff;color:#000;border:2px solid #000;margin-top:12px">CLOSE</button></div><div class="auth-checker"></div></div></div>
 <div class="checker"></div>
 <header>
 <div class="logo-wrap" onclick="goHome()"><img src="logo.png" onerror="this.src='https://via.placeholder.com/120?text=LOGO'" alt="Carsentials Logo"><h1>🏁 <b>CARS</b>ENTIALS <span>RACING</span></h1></div>
