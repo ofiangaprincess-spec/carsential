@@ -18,7 +18,8 @@ const products=[
 {id:17,sku:"CS-AC-017",name:"Side Mirror Power Adjust",category:"Accessories",price:1850,stock:15,img:"https://cld.partsimg.com/d_noimage.jpg/b_white/e_sharpen,e_auto_brightness,e_auto_contrast/f_auto/q_auto:eco,dpr_auto/w_582,h_582,c_pad/images/jgm158el_1",desc:"Left / Right, with signal light"},
 {id:18,sku:"CS-AC-018",name:"Tail Light Assembly LED",category:"Accessories",price:2950,stock:11,img:"https://loremflickr.com/400/300/car,tail,light?lock=18",desc:"LED, brighter at night"},
 {id:19,sku:"CS-AC-019",name:"Exhaust Muffler Stainless",category:"Accessories",price:3300,stock:8,img:"https://loremflickr.com/400/300/car,exhaust?lock=19",desc:"Deep sound, stainless steel"},
-{id:20,sku:"CS-AC-020",name:"Horn Bosch Dual Tone",category:"Accessories",price:950,stock:30,img:"https://m.media-amazon.com/images/I/51L9uFzohWL.jpg",desc:"Loud, for warning"} ];}
+{id:20,sku:"CS-AC-020",name:"Horn Bosch Dual Tone",category:"Accessories",price:950,stock:30,img:"https://m.media-amazon.com/images/I/51L9uFzohWL.jpg",desc:"Loud, for warning"}
+];
 let cart=[],discountType="",currentCat="All",orders=[],isGuest=false,placingOrder=false;
 let users=[{name:"Demo User",email:"bes@gmail.com",pass:"1234",isFirst:true,orderCount:0}],currentUser=null;
 try{const su=JSON.parse(localStorage.getItem('carsentials_users')),so=JSON.parse(localStorage.getItem('carsentials_orders')),sc=JSON.parse(localStorage.getItem('carsentials_current')),cartSaved=JSON.parse(localStorage.getItem('carsentials_cart'));if(su&&su.length)users=su;if(so)orders=so;if(sc)currentUser=users.find(u=>u.email===sc.email)||null;if(cartSaved)cart=cartSaved;}catch(e){}
