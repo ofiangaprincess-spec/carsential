@@ -13,11 +13,11 @@ const products=[
 {id:12,sku:"CS-TI-012",name:"Shock Absorber Front Pair",category:"Tires",price:5200,stock:12,img:"https://www.spareshut.com/cdn/shop/files/20f62c78-fba7-42c7-a561-593893178aab.jpg?v=1774855190",desc:"Smooth ride, less vibration"},
 {id:13,sku:"CS-TI-013",name:"CV Joint Axle",category:"Tires",price:3100,stock:10,img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4G192ehiTyT28cmWdTyZhmjGTzuu4MbKEZqXJFXz3CQ&s=10",desc:"No more clicking sound when turning"},
 {id:14,sku:"CS-TI-014",name:"Wheel Bearing Hub",category:"Tires",price:1750,stock:16,img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7X7x4FW5Bx1MNOpXy2cMbWycwzFJy6mtUe6urrRODBg&s=10",desc:"No humming sound, smooth rotation"},
-{id:15,sku:"CS-AC-015",name:"AC Compressor",category:"Accessories",price:8900,stock:5,img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-ZE-rF7L8hnG2qqsWsErb34rvI_6N1IrSpeaJEJ2P-A&s=10",desc:"Cools quickly, for car air conditioning"},
-{id:16,sku:"CS-AC-016",name:"Condenser Fan Motor",category:"Accessories",price:2400,stock:12,img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJpclsMUnXpl5-usRSXIPvvqzpz9GI-YYQQahqAtR6SQ&s=10",desc:"For car air conditioning system"},
+{id:15,sku:"CS-AC-015",name:"AC Compressor",category:"Accessories",price:8900,stock:5,img:"https://loremflickr.com/400/300/car,engine?lock=15",desc:"Cools quickly, for car air conditioning"},
+{id:16,sku:"CS-AC-016",name:"Condenser Fan Motor",category:"Accessories",price:2400,stock:12,img:"https://loremflickr.com/400/300/car,radiator,fan?lock=16",desc:"For car air conditioning system"},
 {id:17,sku:"CS-AC-017",name:"Side Mirror Power Adjust",category:"Accessories",price:1850,stock:15,img:"https://cld.partsimg.com/d_noimage.jpg/b_white/e_sharpen,e_auto_brightness,e_auto_contrast/f_auto/q_auto:eco,dpr_auto/w_582,h_582,c_pad/images/jgm158el_1",desc:"Left / Right, with signal light"},
-{id:18,sku:"CS-AC-018",name:"Tail Light Assembly LED",category:"Accessories",price:2950,stock:11,img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROPf29BgGJ-vX9jL9BRvmXIDeWwBD08f-72R5BEXAdzA&s=10",desc:"LED, brighter at night"},
-{id:19,sku:"CS-AC-019",name:"Exhaust Muffler Stainless",category:"Accessories",price:3300,stock:8,img:"https://images-na.ssl-images-amazon.com/images/I/81uDodQJjlL.jpg",desc:"Deep sound, stainless steel"},
+{id:18,sku:"CS-AC-018",name:"Tail Light Assembly LED",category:"Accessories",price:2950,stock:11,img:"https://loremflickr.com/400/300/car,tail,light?lock=18",desc:"LED, brighter at night"},
+{id:19,sku:"CS-AC-019",name:"Exhaust Muffler Stainless",category:"Accessories",price:3300,stock:8,img:"https://loremflickr.com/400/300/car,exhaust?lock=19",desc:"Deep sound, stainless steel"},
 {id:20,sku:"CS-AC-020",name:"Horn Bosch Dual Tone",category:"Accessories",price:950,stock:30,img:"https://m.media-amazon.com/images/I/51L9uFzohWL.jpg",desc:"Loud, for warning"}
 let cart=[],discountType="",currentCat="All",orders=[],isGuest=false,placingOrder=false;
 let users=[{name:"Demo User",email:"bes@gmail.com",pass:"1234",isFirst:true,orderCount:0}],currentUser=null;
