@@ -2,11 +2,8 @@
 body{background:#f1f1f1;overflow-x:hidden}
 .checker{height:18px;background:repeating-conic-gradient(#000 0% 25%,#fff 0% 50%) 0 0/36px 36px;border-top:2px solid #000;border-bottom:2px solid #000}
 header{background:#111;color:#fff;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10;flex-wrap:wrap;gap:10px}
-.logo-wrap img{width:60px!important;height:60px!important;max-width:60px!important;object-fit:cover!important;border-radius:50%!important}
-.login-logo{width:80px!important;height:80px!important;max-width:80px!important;object-fit:cover!important;border-radius:50%!important}
-.card img{width:100%!important;height:140px!important;object-fit:cover!important}
-.detail-box img{width:100%!important;height:220px!important;object-fit:cover!important}
-.santa-claus img{width:80px!important;height:auto!important}.logo-wrap img{width:60px;height:60px;object-fit:cover;background:#fff;border:3px solid #fff;border-radius:50%}
+.logo-wrap{display:flex;align-items:center;gap:12px;cursor:pointer}
+.logo-wrap img{width:60px;height:60px;object-fit:cover;background:#fff;border:3px solid #fff;border-radius:50%}
 .logo-wrap h1{font-size:22px}
 .logo-wrap h1 span{background:#000;padding:2px 8px;border:2px solid #fff}
 .logo-wrap h1 b{color:#e60000}
