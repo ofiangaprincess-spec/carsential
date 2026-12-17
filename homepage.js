@@ -1,24 +1,26 @@
 const products=[
-{id:1,sku:"CS-EL-001",name:"Alternator Assembly",category:"Electrical",price:6800,stock:7,img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400",desc:"Charging system, for Toyota Vios / Innova"},
-{id:2,sku:"CS-EL-002",name:"Starter Motor",category:"Electrical",price:5400,stock:6,img:"https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=400",desc:"Heavy duty starter, quick start"},
-{id:3,sku:"CS-EN-003",name:"Engine Oil 4L Fully Synthetic",category:"Engine",price:1800,stock:22,img:"https://images.unsplash.com/photo-1601362840469-51e4d8d58785?w=400",desc:"5W-30, protects the engine, for oil change"},
-{id:4,sku:"CS-EN-004",name:"Radiator Assembly",category:"Engine",price:4200,stock:9,img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400",desc:"Aluminum radiator, prevents overheating"},
-{id:5,sku:"CS-EN-005",name:"Water Pump",category:"Engine",price:2100,stock:11,img:"https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=400",desc:"Coolant pump, prevents overheating"},
-{id:6,sku:"CS-EN-006",name:"Timing Belt Kit",category:"Engine",price:2800,stock:13,img:"https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=400",desc:"With tensioner and bearing"},
-{id:7,sku:"CS-EN-007",name:"Fuel Pump Assembly",category:"Engine",price:3600,stock:8,img:"https://images.unsplash.com/photo-1632731354492-4f1e4f0e0b1e?w=400",desc:"Fuel delivery, for gasoline engine"},
-{id:8,sku:"CS-EN-008",name:"Fuel Injector Set 4pcs",category:"Engine",price:4900,stock:10,img:"https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=400",desc:"Better fuel spray, saves fuel"},
-{id:9,sku:"CS-BR-009",name:"Brake Caliper Front",category:"Brakes",price:3200,stock:10,img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400",desc:"Front caliper, for braking"},
-{id:10,sku:"CS-BR-010",name:"Brake Master Cylinder",category:"Brakes",price:2600,stock:8,img:"https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=400",desc:"Brake pressure, safe braking"},
-{id:11,sku:"CS-BR-011",name:"Brake Hose Set",category:"Brakes",price:950,stock:22,img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400",desc:"Brake fluid hose, durable"},
-{id:12,sku:"CS-TI-012",name:"Shock Absorber Front Pair",category:"Tires",price:5200,stock:12,img:"https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=400",desc:"Smooth ride, less vibration"},
-{id:13,sku:"CS-TI-013",name:"CV Joint Axle",category:"Tires",price:3100,stock:10,img:"https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=400",desc:"No more clicking sound when turning"},
-{id:14,sku:"CS-TI-014",name:"Wheel Bearing Hub",category:"Tires",price:1750,stock:16,img:"https://images.unsplash.com/photo-1542362567-b07e54358753?w=400",desc:"No humming sound, smooth rotation"},
-{id:15,sku:"CS-AC-015",name:"AC Compressor",category:"Accessories",price:8900,stock:5,img:"https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=400",desc:"Cools quickly, for car air conditioning"},
-{id:16,sku:"CS-AC-016",name:"Condenser Fan Motor",category:"Accessories",price:2400,stock:12,img:"https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=400",desc:"For car air conditioning system"},
-{id:17,sku:"CS-AC-017",name:"Side Mirror Power Adjust",category:"Accessories",price:1850,stock:15,img:"https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=400",desc:"Left / Right, with signal light"},
-{id:18,sku:"CS-AC-018",name:"Tail Light Assembly LED",category:"Accessories",price:2950,stock:11,img:"https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=400",desc:"LED, brighter at night"},
-{id:19,sku:"CS-AC-019",name:"Exhaust Muffler Stainless",category:"Accessories",price:3300,stock:8,img:"https://images.unsplash.com/photo-1502877338535-766e1452684a?w=400",desc:"Deep sound, stainless steel"},
-{id:20,sku:"CS-AC-020",name:"Horn Bosch Dual Tone",category:"Accessories",price:950,stock:30,img:"https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=400",desc:"Loud, for warning"}];
+[
+{id:1,sku:"CS-EL-001",name:"Alternator Assembly",category:"Electrical",price:6800,stock:7,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Car%20alternator%20on%20a%20workbench%20surrounded%20by%20various%20auto%20parts%20in%20a%20garage%20setting.jpg?width=400",desc:"Charging system, for Toyota Vios / Innova"},
+{id:2,sku:"CS-EL-002",name:"Starter Motor",category:"Electrical",price:5400,stock:6,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Automobile%20starter.JPG?width=400",desc:"Heavy duty starter, quick start"},
+{id:3,sku:"CS-EN-003",name:"Engine Oil 4L Fully Synthetic",category:"Engine",price:1800,stock:22,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Pouring%20engine%20oil%20to%20motor.jpg?width=400",desc:"5W-30, protects the engine, for oil change"},
+{id:4,sku:"CS-EN-004",name:"Radiator Assembly",category:"Engine",price:4200,stock:9,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Automobile%20radiator.jpg?width=400",desc:"Aluminum radiator, prevents overheating"},
+{id:5,sku:"CS-EN-005",name:"Water Pump",category:"Engine",price:2100,stock:11,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Pompa%20wody2.jpg?width=400",desc:"Coolant pump, prevents overheating"},
+{id:6,sku:"CS-EN-006",name:"Timing Belt Kit",category:"Engine",price:2800,stock:13,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Timing%20belt.jpg?width=400",desc:"With tensioner and bearing"},
+{id:7,sku:"CS-EN-007",name:"Fuel Pump Assembly",category:"Engine",price:3600,stock:8,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Bosch%20Fuel%20Pump%200%20580%20254%20957-92468.jpg?width=400",desc:"Fuel delivery, for gasoline engine"},
+{id:8,sku:"CS-EN-008",name:"Fuel Injector Set 4pcs",category:"Engine",price:4900,stock:10,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Changing%20a%20fuel%20injector%20while%20performing%20maintenance%20on%20a%20car%20engine.jpg?width=400",desc:"Better fuel spray, saves fuel"},
+{id:9,sku:"CS-BR-009",name:"Brake Caliper Front",category:"Brakes",price:3200,stock:10,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Hamulec%20tarczowy.jpg?width=400",desc:"Front caliper, for braking"},
+{id:10,sku:"CS-BR-010",name:"Brake Master Cylinder",category:"Brakes",price:2600,stock:8,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Brake%20master%20cylinder.jpg?width=400",desc:"Brake pressure, safe braking"},
+{id:11,sku:"CS-BR-011",name:"Brake Hose Set",category:"Brakes",price:950,stock:22,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Brake%20hose.jpg?width=400",desc:"Brake fluid hose, durable"},
+{id:12,sku:"CS-TI-012",name:"Shock Absorber Front Pair",category:"Tires",price:5200,stock:12,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Shock%20absorber.jpg?width=400",desc:"Smooth ride, less vibration"},
+{id:13,sku:"CS-TI-013",name:"CV Joint Axle",category:"Tires",price:3100,stock:10,img:"https://commons.wikimedia.org/wiki/Special:FilePath/CV%20joint.jpg?width=400",desc:"No more clicking sound when turning"},
+{id:14,sku:"CS-TI-014",name:"Wheel Bearing Hub",category:"Tires",price:1750,stock:16,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Wheel%20bearing.jpg?width=400",desc:"No humming sound, smooth rotation"},
+{id:15,sku:"CS-AC-015",name:"AC Compressor",category:"Accessories",price:8900,stock:5,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Air%20conditioning%20compressor.jpg?width=400",desc:"Cools quickly, for car air conditioning"},
+{id:16,sku:"CS-AC-016",name:"Condenser Fan Motor",category:"Accessories",price:2400,stock:12,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Radiator%20fan.jpg?width=400",desc:"For car air conditioning system"},
+{id:17,sku:"CS-AC-017",name:"Side Mirror Power Adjust",category:"Accessories",price:1850,stock:15,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Side%20mirror.jpg?width=400",desc:"Left / Right, with signal light"},
+{id:18,sku:"CS-AC-018",name:"Tail Light Assembly LED",category:"Accessories",price:2950,stock:11,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Tail%20light.jpg?width=400",desc:"LED, brighter at night"},
+{id:19,sku:"CS-AC-019",name:"Exhaust Muffler Stainless",category:"Accessories",price:3300,stock:8,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Muffler.jpg?width=400",desc:"Deep sound, stainless steel"},
+{id:20,sku:"CS-AC-020",name:"Horn Bosch Dual Tone",category:"Accessories",price:950,stock:30,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Car%20horn.jpg?width=400",desc:"Loud, for warning"}
+]
 let cart=[],discountType="",currentCat="All",orders=[],isGuest=false,placingOrder=false;
 let users=[{name:"Demo User",email:"bes@gmail.com",pass:"1234",isFirst:true,orderCount:0}],currentUser=null;
 try{const su=JSON.parse(localStorage.getItem('carsentials_users')),so=JSON.parse(localStorage.getItem('carsentials_orders')),sc=JSON.parse(localStorage.getItem('carsentials_current')),cartSaved=JSON.parse(localStorage.getItem('carsentials_cart'));if(su&&su.length)users=su;if(so)orders=so;if(sc)currentUser=users.find(u=>u.email===sc.email)||null;if(cartSaved)cart=cartSaved;}catch(e){}
