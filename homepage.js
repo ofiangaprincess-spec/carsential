@@ -1,6 +1,6 @@
 const products=[
 [
-{id:1,sku:"CS-EL-001",name:"Alternator Assembly",category:"Electrical",price:6800,stock:7,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Car%20alternator%20on%20a%20workbench%20surrounded%20by%20various%20auto%20parts%20in%20a%20garage%20setting.jpg?width=400",desc:"Charging system, for Toyota Vios / Innova"},
+{id:1,sku:"CS-EL-001",name:"Alternator Assembly",category:"Electrical",price:6800,stock:7,img:"img:"https://www.rotatingelectrics.co.uk/cdn/shop/collections/alternator_parts.jpg?v=1787564170""},
 {id:2,sku:"CS-EL-002",name:"Starter Motor",category:"Electrical",price:5400,stock:6,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Automobile%20starter.JPG?width=400",desc:"Heavy duty starter, quick start"},
 {id:3,sku:"CS-EN-003",name:"Engine Oil 4L Fully Synthetic",category:"Engine",price:1800,stock:22,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Pouring%20engine%20oil%20to%20motor.jpg?width=400",desc:"5W-30, protects the engine, for oil change"},
 {id:4,sku:"CS-EN-004",name:"Radiator Assembly",category:"Engine",price:4200,stock:9,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Automobile%20radiator.jpg?width=400",desc:"Aluminum radiator, prevents overheating"},
